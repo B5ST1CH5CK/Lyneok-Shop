@@ -1,0 +1,347 @@
+@keyframes FadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(-50px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ===== СБРОС ОТСТУПОВ ===== */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    background-color: #f1f1f1;
+}
+
+/* ===== ШАПКА ===== */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 50px;
+    background: white;
+    border-bottom: 1px solid #e0e0e0;
+}
+
+header.background {
+    opacity: 0.75;
+}
+
+/* ===== ЛОГОТИП ===== */
+.txt-logo {
+    font-family: 'Arial Black', sans-serif;
+    font-weight: 900;
+    font-size: 36px;
+    display: flex;
+    align-items: center;
+    white-space: nowrap;
+    gap: 5px;
+    color: #000000;
+    margin: 0;
+}
+
+.logo-letters {
+    background: linear-gradient(180deg, #ff1a3e 0%, #ff1a3e 80%, #ff6070 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    position: relative;
+    cursor: text;
+}
+
+.logo-letters::before {
+    content: 'LY';
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: linear-gradient(130deg, rgba(255,255,255,0.4) 0%, rgba(255,255,255,0.4) 30%, transparent 31%, transparent 100%);
+    transform: skewX(-20deg);
+    -webkit-background-clip: text;
+    background-clip: text;
+    color: transparent;
+    overflow: hidden;
+}
+
+/* ===== НАВИГАЦИЯ ===== */
+nav {
+    display: flex;
+    gap: 25px;
+    align-items: center;
+}
+
+.str {
+    color: #000000;
+    padding: 8px 12px;
+    text-decoration: none;
+    font-size: 18px;
+    font-weight: 600;
+    transition: 0.3s;
+    animation: FadeIn 0.8s ease;
+    margin-top: 12px;
+}
+
+.str:hover {
+    transform: scale(1.05);
+}
+
+.str:active {
+    transform: scale(0.95);
+}
+
+/* ===== СЕКЦИИ ===== */
+section {
+    background-color: #ffffff;
+    animation: FadeIn 0.8s ease;
+    border: 1px solid black;
+    border-radius: 15px;
+    margin: 30px 75px;
+    padding: 30px 40px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+}
+
+h1 {
+    animation: FadeIn 0.8s ease;
+    margin: 0;
+}
+
+h2 {
+    font-size: 28px;
+    font-weight: 700;
+    margin-bottom: 15px;
+    animation: FadeIn 0.8s ease;
+}
+
+.abz {
+    font-size: 18px;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    animation: FadeIn 0.8s ease;
+}
+
+/* ===== КНОПКА ===== */
+.purchase {
+    animation: FadeIn 0.8s ease;
+    background-color: black;
+    color: #ffffff;
+    border: none;
+    border-radius: 10px;
+    padding: 12px 30px;
+    font-size: 16px;
+    transition: 0.3s;
+    cursor: pointer;
+}
+
+.purchase:hover {
+    transform: scale(1.1);
+}
+
+.purchase:active {
+    transform: scale(0.9);
+}
+
+/* ===== ПОДВАЛ ===== */
+footer {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    padding: 30px 20px 20px;
+    border-top: 1px solid #ddd;
+    margin: 0 50px;
+}
+
+footer p {
+    font-size: 14px;
+    color: #666;
+    margin-bottom: 10px;
+}
+
+footer nav {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.ssylky {
+    text-decoration: none;
+    color: black;
+    font-size: 14px;
+    transition: 0.3s;
+    animation: FadeIn 0.8s ease;
+}
+
+.ssylky:hover {
+    text-decoration: underline;
+}
+
+/* ============================================
+   АДАПТИВ
+   ============================================ */
+
+/* ===== 1. ПЛАНШЕТЫ ВЕРТИКАЛЬНО (769-1024px) ===== */
+@media (min-width: 769px) and (max-width: 1024px) {
+    header {
+        padding: 15px 30px;
+    }
+
+    .txt-logo {
+        font-size: 30px;
+    }
+
+    .str {
+        font-size: 16px;
+        padding: 6px 10px;
+    }
+
+    nav {
+        gap: 15px;
+    }
+
+    section {
+        margin: 25px 40px;
+        padding: 25px 30px;
+    }
+
+    h2 {
+        font-size: 24px;
+    }
+
+    .abz {
+        font-size: 16px;
+    }
+
+    footer {
+        margin: 0 30px;
+    }
+}
+
+/* ===== 2. ТЕЛЕФОНЫ ГОРИЗОНТАЛЬНО (481-768px) ===== */
+@media (min-width: 481px) and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 15px 20px;
+        gap: 12px;
+    }
+
+    .txt-logo {
+        font-size: 28px;
+    }
+
+    nav {
+        gap: 15px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .str {
+        font-size: 15px;
+        padding: 6px 12px;
+    }
+
+    section {
+        margin: 20px 25px;
+        padding: 20px 25px;
+    }
+
+    h2 {
+        font-size: 22px;
+    }
+
+    .abz {
+        font-size: 15px;
+    }
+
+    .purchase {
+        width: 100%;
+        text-align: center;
+        padding: 14px;
+    }
+
+    footer {
+        margin: 0 20px;
+        padding: 25px 0 15px;
+    }
+
+    footer nav {
+        gap: 15px;
+        flex-wrap: wrap;
+    }
+}
+
+/* ===== 3. ТЕЛЕФОНЫ ВЕРТИКАЛЬНО (320-480px) ===== */
+@media (max-width: 480px) {
+    header {
+        flex-direction: column;
+        align-items: center;
+        padding: 12px 15px;
+        gap: 10px;
+    }
+
+    .txt-logo {
+        font-size: 22px;
+    }
+
+    nav {
+        gap: 10px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .str {
+        font-size: 13px;
+        padding: 5px 10px;
+    }
+
+    section {
+        margin: 15px 12px;
+        padding: 15px 18px;
+        border-radius: 10px;
+    }
+
+    h2 {
+        font-size: 20px;
+        margin-bottom: 10px;
+    }
+
+    .abz {
+        font-size: 14px;
+        line-height: 1.5;
+    }
+
+    .purchase {
+        width: 100%;
+        text-align: center;
+        padding: 12px;
+        font-size: 14px;
+        border-radius: 8px;
+    }
+
+    footer {
+        margin: 0 15px;
+        padding: 20px 0 10px;
+    }
+
+    footer p {
+        font-size: 12px;
+    }
+
+    footer nav {
+        gap: 12px;
+        flex-wrap: wrap;
+    }
+
+    .ssylky {
+        font-size: 12px;
+    }
+}

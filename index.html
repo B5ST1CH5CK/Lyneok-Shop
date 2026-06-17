@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="ru">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width initial-scale=1.0">
+        <title>Lyneok Shop | Главная</title>
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" type="image/x-icon" href="favicon.ico">
+    </head>
+    <body>
+        <header>
+            <h1 class="txt-logo"><span class="logo-letters">LY</span>neok Shop</h1>
+            <a class="str" href="index.html">Главная</a>
+            <a class="str" href="services.html">Услуги</a>
+            <a class="str" href="proofs">Портфолио</a>
+        </header>
+        <main>
+            <section>
+                <h2>Добро пожаловать!</h2>
+                <p class="abz">На этом сайте вы можете увидеть мои работы и заказать у меня услуги по роблоксу</p>
+                <button class="purchase" id="orderBtn">Заказать</button>
+            </section>
+            <section>
+                <h2>Кто я такой?</h2>
+                <p class="abz">Мой никнейм STX (santex) и на этом сайте я выполняю ряд услуг по роблоксу</p>
+            </section>
+        </main>
+        <footer>
+            <p>2026 Все права защищены</p>
+            <nav>
+                <a class="ssylky" href="tg://user?id=6006450072">Telegram</a>
+                <a class="ssylky" href="https://www.roblox.com/users/3260003729/profile?friendshipSourceType=PlayerSearch">Roblox</a>
+            </nav>
+        </footer>
+        <script>
+        document.getElementById('pageSelector').addEventListener('change', function() {
+            window.location.href = this.value;
+        });
+
+        document.getElementById('orderBtn').addEventListener('click', function(e) {
+            window.location.href = 'tg://user?id=6006450072';
+        });
+
+        document.getElementById('orderBtn').addEventListener('click', function(e) {
+            window.open('tg://user?id=6006450072', '_blank');
+        });
+        </script>
+    </body>
+</html>
